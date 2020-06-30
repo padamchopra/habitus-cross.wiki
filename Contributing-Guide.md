@@ -5,6 +5,7 @@ Follow the [official firebase documentation](https://firebase.google.com/docs/fl
 - Name the firebase project `Habito`.
 - Before adding apps, go to `Authentication` under `Develop`, and click on the `Set up sign-in method` button. Enable `Email/Password`, `Google`, `Facebook` and click `Save`.
 - Android package name: `me.padamchopra.habito`
+- Be sure to enter your SHA key so that authentication can work properly
 - iOS Bundle identifier: `me.padamchopra.habito`
 
 
